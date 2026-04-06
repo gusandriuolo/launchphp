@@ -1,0 +1,113 @@
+/* ============================================================
+   base.css — Reset y variables globales · LaunchPHP
+   ============================================================ */
+
+/* ── Variables ─────────────────────────────────────────────── */
+:root {
+    /* Paleta principal */
+    --primario:      #6366f1;
+    --primario-dark: #4f46e5;
+    --primario-soft: #e0e7ff;
+
+    /* Neutros */
+    --bg:        #f8fafc;
+    --superficie: #ffffff;
+    --borde:     #e2e8f0;
+    --borde-dark:#cbd5e1;
+
+    /* Textos */
+    --texto:      #0f172a;
+    --texto-2:    #475569;
+    --texto-3:    #94a3b8;
+
+    /* Estados */
+    --exito:      #22c55e;
+    --exito-bg:   #f0fdf4;
+    --error:      #ef4444;
+    --error-bg:   #fef2f2;
+    --advertencia:#f59e0b;
+    --adv-bg:     #fffbeb;
+    --info:       #3b82f6;
+    --info-bg:    #eff6ff;
+
+    /* Sidebar */
+    --sidebar-bg:     #0f172a;
+    --sidebar-borde:  #1e293b;
+    --sidebar-texto:  #94a3b8;
+    --sidebar-active: #f8fafc;
+    --sidebar-hover:  #1e293b;
+    --sidebar-w:      240px;
+
+    /* Sombras */
+    --sombra-sm: 0 1px 3px rgba(0,0,0,.08);
+    --sombra:    0 4px 16px rgba(0,0,0,.08);
+    --sombra-lg: 0 8px 32px rgba(0,0,0,.12);
+
+    /* Bordes */
+    --radio:    8px;
+    --radio-lg: 12px;
+    --radio-xl: 20px;
+}
+
+/* ── Reset ──────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    font-size: .9375rem;
+    line-height: 1.6;
+    color: var(--texto);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: var(--primario); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, input, select, textarea { font: inherit; }
+ul, ol { list-style: none; }
+
+/* ── Tipografía ─────────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--texto);
+}
+h1 { font-size: 1.875rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.125rem; }
+
+p { margin-bottom: 1rem; }
+p:last-child { margin-bottom: 0; }
+
+/* ── Scrollbar ──────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--borde-dark); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--texto-3); }
+
+/* ── Utilidades ─────────────────────────────────────────────── */
+.texto-muted  { color: var(--texto-3); }
+.texto-2      { color: var(--texto-2); }
+.texto-exito  { color: var(--exito); }
+.texto-error  { color: var(--error); }
+.texto-center { text-align: center; }
+.fw-700       { font-weight: 700; }
+.fw-800       { font-weight: 800; }
+.mt-1  { margin-top: .5rem; }
+.mt-2  { margin-top: 1rem; }
+.mt-3  { margin-top: 1.5rem; }
+.mb-1  { margin-bottom: .5rem; }
+.mb-2  { margin-bottom: 1rem; }
+.mb-3  { margin-bottom: 1.5rem; }
+.gap-1 { gap: .5rem; }
+.gap-2 { gap: 1rem; }
+.d-flex { display: flex; }
+.align-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.flex-wrap { flex-wrap: wrap; }
+.w-100 { width: 100%; }
+.d-none { display: none !important; }
